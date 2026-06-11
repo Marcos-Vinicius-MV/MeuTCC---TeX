@@ -723,19 +723,21 @@
         
         {\setlength{\tabcolsep}{3pt} 
         \begin{tabular}{p{\mylen} l}
-        \@nomeBancaUm & \@instBancaUm \\ %\\ - tirou espaço de assinatura
+        \@nomeBancaUm & \@instBancaUm \\
+        \\ % espaço para assinatura
       
          \ifthenelse{\equal{\@nomeBancaDois}{\@empty}}% % se 2. banca nao existir, nao
          {}%                                            % produza nada
-         {\@nomeBancaDois &\@instBancaDois\\}%   % caso contrario, escreva-a
-         
+         {\@nomeBancaDois &\@instBancaDois} \\   % caso contrario, escreva-a com espaço
+         \\ 
+
          \ifthenelse{\equal{\@nomeBancaTres}{\@empty}}% % se 3. banca nao existir, nao
          {}%                                            % produza nada
-         {\@nomeBancaTres & \@instBancaTres\\}%   % caso contrario, escreva-a
-                  
+         {\@nomeBancaTres & \@instBancaTres\\ \\}%   % caso contrario, escreva-a com espaço
+       
          \ifthenelse{\equal{\@nomeBancaQuatro}{\@empty}}% % se 4. banca nao existir, nao
          {}%                                            % produza nada
-         {\@nomeBancaQuatro & \@instBancaQuatro\\}%   % caso contrario, escreva-a
+         {\@nomeBancaQuatro & \@instBancaQuatro\\ \\}%   % caso contrario, escreva-a com espaço
          \end{tabular}}\hfill        
     }      
       
